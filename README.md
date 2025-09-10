@@ -12,7 +12,7 @@ A professional, responsive website showcasing the Marvel Cinematic Universe with
 
 ## 🚀 Live Demo
 
-**GitHub Pages**: https://aryanjha05.github.io/MARVAL-MCU-/
+**GitHub Pages**: [Go..Live..](https://aryanjha05.github.io/Marvel/)
 
 ## 🛠️ Technologies Used
 
